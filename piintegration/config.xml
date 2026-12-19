@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+  <name>piintegration</name>
+  <displayName><![CDATA[Pi Testnet]]></displayName>
+  <version>1.0.0</version>
+  <description><![CDATA[Pi Browser verification and Pi Testnet payments for PrestaShop.]]></description>
+  <author><![CDATA[emplant2000]]></author>
+  <tab>payments_gateways</tab>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+  <limited_countries></limited_countries>
+</module>
